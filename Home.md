@@ -7,6 +7,7 @@ https://trello.com/invite/b/643d8a0fba4269bbf5e6348a/ATTI5dd28eb3e32cffabffe2693
 ### engine terminology
 * message
 * device
+* feature
 * firmware
 * commands
 * gadget
