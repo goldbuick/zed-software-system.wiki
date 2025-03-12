@@ -1,5 +1,12 @@
 # Welcome to the zed-software-system wiki!
 
+## Getting started
+
+## Community
+* link to host-or-join lobby
+
+
+## Project
 ### engine terminology
 * message
 * device
