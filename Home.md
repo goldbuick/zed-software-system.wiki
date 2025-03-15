@@ -1,12 +1,14 @@
-# Welcome to the zed-software-system wiki!
+# about zed.cafe
 
-## Getting started
+## getting started
+* start with an [overview](overview) of the zed.cafe terminal
+* or read a [tutorial](tutorial) 
+* or check out the [FAQ pages](faqpages) for answers to frequently asked questions!
 
-## Community
+## community
 * link to host-or-join lobby
 
-
-## Project
+## project
 ### engine terminology
 * message
 * device
