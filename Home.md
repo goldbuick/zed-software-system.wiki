@@ -6,6 +6,7 @@
 * or check out the [FAQ pages](faqpages) for answers to frequently asked questions!
 
 ## community
+* made with zed.cafe 
 * link to host-or-join lobby
 
 ## project
