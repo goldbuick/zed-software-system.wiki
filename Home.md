@@ -3,7 +3,7 @@
 ## getting started
 * start with an [overview](overview) of the zed.cafe terminal
 * or read a [tutorial](tutorial) 
-* or check out the [FAQ pages](faqpages) for answers to frequently asked questions!
+* or check out the [faq pages](faqpages) for answers to frequently asked questions!
 
 ## community
 * made with zed.cafe 
