@@ -13,6 +13,7 @@
 * engine [terminology and structure](engine)
 * dive into how [multiplayer](multiplayer) works in zed.cafe
 * tips for [debugging](debugging) your code 
+* how to [share](share) something you have made in zed.cafe
 
 ### sol lucet omnibus
 feedback wanted !
