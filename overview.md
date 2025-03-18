@@ -1,5 +1,7 @@
 # description
 
+when you first open https://zed.cafe it should default to a blue open terminal.
+
 # features
 
 ### terminal cli
