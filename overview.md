@@ -1,6 +1,10 @@
 # description
 
-when you first open https://zed.cafe it should default to a blue open terminal.
+when you first open https://zed.cafe it should default to a blue open terminal. the terminal is one of the ways you interact with games and software on zed.cafe.
+* press esc to close the terminal
+* type ? to open the terminal
+
+content on zed.cafe is made up of **codepages** organized into **books**.
 
 # features
 
