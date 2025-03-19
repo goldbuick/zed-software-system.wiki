@@ -1,7 +1,7 @@
 # about zed.cafe
 
 ## getting started
-* start with an [overview](overview) of the zed.cafe terminal
+* start with an [overview](overview) of zed.cafe page
 * or read a [tutorial](tutorial) 
 * or check out the [faq pages](faqpages) for answers to frequently asked questions!
 
