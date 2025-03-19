@@ -25,16 +25,21 @@ what kinds of codepages are there?
 
 # features
 
-### terminal cli
+## terminal cli
 
-### codepage editor
-<img src="https://github.com/goldbuick/zed-software-system/blob/main/rez/codepage-terminal.png"  width="600">
+## codepage editor
 
-* board view
-* sidebar scroll
-* gadget scroll
+## board view
 
-# codepages
-<img src="https://github.com/goldbuick/zed-software-system/blob/main/rez/page-list-terminal.png"  width="600">
+## sidebar scroll
 
+## object scroll
+
+## gadget scroll
+
+## eight track synth
+
+## built-in integrations 
+
+## mobile ui
 
