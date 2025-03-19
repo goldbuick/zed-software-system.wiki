@@ -26,28 +26,37 @@ what kinds of codepages are there?
 # features
 
 ### terminal cli
-the cli gives the main player (operator) the ability to make changes to the running codepages
+the cli gives the main player (operator) the ability to make changes to the running codepages.
+[#clicommands](clicommands) if you want to dive into begin a console cowboy.
 
 ### codepage editor
-syntax highlighted zss code editor
+syntax highlighted zss code editor. Take a peek at the [editor overview](editoroverview)
 
 ### board view
-the main stage area of the game, scrolling view that takes up the space the sidebar does not use
+the main stage area of the game, scrolling view that takes up the space the sidebar does not use.
+for a more in depth look at the [board view](boardview) detailing the visuals used.
 
 ### sidebar scroll
-instead of having a fixed sidebar like zzt, zed.cafe uses scroll elements. so you build your sidebar from lines of text & hyperlinks
+instead of having a fixed sidebar like zzt, zed.cafe uses scroll elements. you build your sidebar from lines of text & hyperlinks.
+click through to a quick [sidebar tutorial](sidebartutorial) to see how to create, update and hide the sidebar.
 
 ### object scroll
-zed.cafe's equivalent of a zzt scroll, opened by objects that have lines of text & hyperlinks
+zed.cafe's equivalent of a zzt scroll, opened by objects that have lines of text & hyperlinks.
+there is a reference complete list of [object scroll](objectscroll) text & hyperlink types.
 
 ### gadget scroll
-a debug/manual edit tool for elements on a board
+a debug/manual edit tool for elements on a board. this tool is currently enabled from the terminal cli by running `#gadget`. 
+understanding what you can do with the [gadget scroll](gadgetscroll) on the board view
 
 ### eight track synth
-the commands `#play` and `#bgplay` are joined by `#synth` an 8 channel retro synth powered by https://tonejs.github.io/ 
+the commands `#play` and `#bgplay` are joined by `#synth` an 8 channel retro synth powered by https://tonejs.github.io/.
+we tried to better support separate music and sfx. affording sfx to play at the same time as music. added broader variety of tones output by the [eight track synth](eighttracksynth). 
 
 ### built-in integrations 
-currently you can connect to twitch chat, and broadcast to twitch. also have built-in `#tts`. https://streamer.bot/ and https://elevenlabs.io/ coming next.
+currently you can connect to twitch chat, and broadcast to twitch. also have built-in `#tts`.
+[integrations](integrations) is where you get chat participation games and other ways of hooking up interesting data to your software.
 
 ### mobile ui
 we want to be able to play and participate from phones too!
+while we want to support creating content from mobile as well, our current focus is mobile players.
+
