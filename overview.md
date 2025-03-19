@@ -6,11 +6,18 @@ when you first open https://zed.cafe it should default to a blue open terminal. 
 
 content on zed.cafe is made up of **codepages** organized into **books**.
 
-what is a codepage? a simple union of code + data. 
+what is a codepage? 
+* a unit of content that is code + data
+* you describe the **kind** of data you want with `@` stats
+* you can update different `@stats` on the data stored in the codepage.
 
-you describe the **kind** of data you want with `@` stats.
-
-and you can update different `@stats` on the data stored in the codepage.
+what kinds of codepages are there?
+* object
+* terrain
+* board
+* loader
+* charset
+* palette
 
 # features
 
