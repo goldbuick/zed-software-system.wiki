@@ -7,7 +7,8 @@
 
 ## community
 * made with zed.cafe 
-* link to host-or-join lobby
+* link to host-or-join lobbies
+* links to starter kit books
 
 ## project
 * engine [terminology and structure](engine)
