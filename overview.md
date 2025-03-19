@@ -46,7 +46,7 @@ a debug/manual edit tool for elements on a board
 ### eight track synth
 the commands `#play` and `#bgplay` are joined by `#synth` an 8 channel retro synth powered by https://tonejs.github.io/ 
 
-## built-in integrations 
+### built-in integrations 
 currently you can connect to twitch chat, and broadcast to twitch. also have built-in `#tts`. https://streamer.bot/ and https://elevenlabs.io/ coming next.
 
 ### mobile ui
