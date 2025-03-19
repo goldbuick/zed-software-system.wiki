@@ -15,6 +15,5 @@
 * tips for [debugging](debugging) your code 
 * how to [share](share) something you have made in zed.cafe
 
-### sol lucet omnibus
-feedback wanted !
+## sol lucet omnibus
 https://trello.com/invite/b/643d8a0fba4269bbf5e6348a/ATTI5dd28eb3e32cffabffe26939fbe1ed64B421F81F/zss
