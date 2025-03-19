@@ -4,9 +4,7 @@ when you first open https://zed.cafe it should default to a blue open terminal. 
 * press esc to close the terminal
 * type ? to open the terminal
 
-content on zed.cafe is made up of **codepages** organized into **books**.
-
-what is a codepage? 
+content on zed.cafe is made up of **codepages** organized into **books**. what is a codepage? 
 * a unit of content that is code + data
 * you describe the **kind** of data you want with `@` stats
 * you can update different `@stats` on the data stored in the codepage.
