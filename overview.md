@@ -27,7 +27,7 @@ what kinds of codepages are there?
 
 ### terminal cli
 the cli gives the main player (operator) the ability to make changes to the running codepages.
-[#clicommands](clicommands) if you want to dive into begin a console cowboy.
+[#clicommands](clicommands) if you want to dive into being a console cowboy.
 
 ### codepage editor
 syntax highlighted zss code editor. Take a peek at the [editor overview](editoroverview)
