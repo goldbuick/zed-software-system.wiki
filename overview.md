@@ -25,21 +25,29 @@ what kinds of codepages are there?
 
 # features
 
-## terminal cli
+### terminal cli
+the cli gives the main player (operator) the ability to make changes to the running codepages
 
-## codepage editor
+### codepage editor
+syntax highlighted zss code editor
 
-## board view
+### board view
+the main stage area of the game, scrolling view that takes up the space the sidebar does not use
 
-## sidebar scroll
+### sidebar scroll
+instead of having a fixed sidebar like zzt, zed.cafe uses scroll elements. so you build your sidebar from lines of text & hyperlinks
 
-## object scroll
+### object scroll
+zed.cafe's equivalent of a zzt scroll, opened by objects that have lines of text & hyperlinks
 
-## gadget scroll
+### gadget scroll
+a debug/manual edit tool for elements on a board
 
-## eight track synth
+### eight track synth
+the commands `#play` and `#bgplay` are joined by `#synth` an 8 channel retro synth powered by https://tonejs.github.io/ 
 
 ## built-in integrations 
+currently you can connect to twitch chat, and broadcast to twitch. also have built-in `#tts`. https://streamer.bot/ and https://elevenlabs.io/ coming next.
 
-## mobile ui
-
+### mobile ui
+we want to be able to play and participate from phones too!
