@@ -4,6 +4,7 @@
 # features
 ### single char scroll
 * empty
+  * copy coords
 * terrain
   * collision
   * pushable
@@ -11,6 +12,7 @@
   * char
   * color
   * bg
+  * copy coords
   * make empty
 * object
   * cycle
@@ -20,6 +22,7 @@
   * char
   * color
   * bg
+  * copy coords
   * make empty
 
 ### multi-char scroll
