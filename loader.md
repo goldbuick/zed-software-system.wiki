@@ -1,4 +1,4 @@
 ## stats
-#### `@loader`
+#### `@loader [name of loader]`
 #### `@format`
 #### `@event`
