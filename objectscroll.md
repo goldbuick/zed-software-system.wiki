@@ -2,4 +2,6 @@
 ...
 
 # features
-### ...
+### `text $formatting` 
+
+### `!hyperlinks`
