@@ -23,4 +23,11 @@
   * make empty
 
 ### multi-char scroll
+* copy elements
+* paste elements
+* copy coords
+* set chars
+* set colors
+* set bgs
+* make empty
 
