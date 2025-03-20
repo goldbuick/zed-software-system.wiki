@@ -1,5 +1,4 @@
-## object codepage stats
-
+## codepage stats
 #### `@char`
 #### `@color`
 #### `@bg`
