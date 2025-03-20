@@ -1,4 +1,5 @@
 ## stats
+#### `@terrain`
 #### `@char`
 #### `@color`
 #### `@bg`
