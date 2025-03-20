@@ -1,3 +1,6 @@
-## stats
+# description
+...
+
+# stats
 #### `@palette [name of palette]`
 
