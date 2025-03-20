@@ -1,5 +1,5 @@
 ## stats
-#### `@board`
+#### `@board [name of board]`
 #### `@isdark`
 #### `@startx`
 #### `@starty`
