@@ -1,4 +1,4 @@
-## codepage stats
+## stats
 #### `@char`
 #### `@color`
 #### `@bg`
