@@ -14,14 +14,14 @@ content on zed.cafe is made up of **codepages** organized into **books**. what i
 * you can update different `@stats` on the data stored in the codepage.
 
 what kinds of codepages are there?
-* `@object` - all moveable chars are made with objects
-* `@terrain` - terrain is not moveable and is used to create floor / wall / water
-* `@board` - boards contain terrain & objects and show the player
-* `@loader` - loaders handle a broad range of events
+* [`@object`](object) - all moveable chars are made with objects
+* [`@terrain`](terrain) - terrain is not moveable and is used to create floor / wall / water
+* [`@board`](board) - boards contain terrain & objects and show the player
+* [`@loader`](loader) - loaders handle a broad range of events
   * used to include external input into your game - twitch chat, streamerbot(soon)
   * used to import external content into your game - zzt, charset, palette, text, and json files
-* `@charset` - we are limited to one active charset at a time, but a book can have several to switch between
-* `@palette` - we are limited to one active palette at a time, but a book can have several to switch between 
+* [`@charset`](charset) - we are limited to one active charset at a time, but a book can have several to switch between
+* [`@palette`](palette) - we are limited to one active palette at a time, but a book can have several to switch between 
 
 # features
 
