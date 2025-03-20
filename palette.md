@@ -1,3 +1,3 @@
 ## stats
-#### `@palette`
+#### `@palette [name of palette]`
 
