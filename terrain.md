@@ -1,4 +1,7 @@
-## stats
+# description
+...
+
+# stats
 #### `@terrain [name of terrain]`
 #### `@char`
 #### `@color`
