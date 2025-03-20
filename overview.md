@@ -36,13 +36,13 @@ syntax highlighted zss code editor. Take a peek at the [editor overview](editoro
 the main stage area of the game, scrolling view that takes up the space the sidebar does not use.
 for a more in depth look at the [board view](boardview) detailing the visuals used.
 
-### sidebar scroll
-instead of having a fixed sidebar like zzt, zed.cafe uses scroll elements. you build your sidebar from lines of text & hyperlinks.
-click through to a quick [sidebar tutorial](sidebartutorial) to see how to create, update and hide the sidebar.
-
 ### object scroll
 zed.cafe's equivalent of a zzt scroll, opened by objects that have lines of text & hyperlinks.
 there is a reference complete list of [object scroll](objectscroll) text & hyperlink types.
+
+### sidebar scroll
+instead of having a fixed sidebar like zzt, zed.cafe uses scroll elements. you build your sidebar from lines of text & hyperlinks.
+click through to a quick [sidebar tutorial](sidebartutorial) to see how to create, update and hide the sidebar.
 
 ### gadget scroll
 a debug/manual edit tool for elements on a board. this tool is currently enabled from the terminal cli by running `#gadget`. 
