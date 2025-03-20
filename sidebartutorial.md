@@ -1,5 +1,5 @@
 # description
 ...
 
-# features
+# sections
 ### ...
