@@ -2,9 +2,8 @@
 #### `@char`
 #### `@color`
 #### `@bg`
-#### `@p1` `@p2` `@p3`
-#### `@char`
 #### `@cycle`
+#### `@p1` `@p2` `@p3`
 #### `@light`
 #### `@stepx`
 #### `@stepy`
@@ -12,4 +11,3 @@
 #### `@isdestructible`
 #### `@iswalk` `@iswalking`
 #### `@isswim` `@isswimming`
-#### `@issolid`
