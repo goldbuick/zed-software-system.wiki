@@ -1,3 +1,3 @@
 ## stats
-#### `@charset`
+#### `@charset [name of charset]`
 
