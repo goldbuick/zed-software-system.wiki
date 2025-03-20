@@ -1,4 +1,5 @@
 ## stats
+#### `@[name of object]`
 #### `@char`
 #### `@color`
 #### `@bg`
