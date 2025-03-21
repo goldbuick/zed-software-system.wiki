@@ -5,11 +5,37 @@ board codepages describe a 60x25 area of chars. a board is composed of terrain, 
 
 # stats
 #### `@board [name of board]`
+you use @board to signal that this is a board codepage. and the remainder of the line is used for the name.
+```
+'sets name to "welcome to grasstown"
+@board welcome to grasstown
+
+'sets name to "castle"
+@board castle
+
+'sets name to "round 9"
+@board round 9
+```
+
 #### `@isdark`
-#### `@startx`
-#### `@starty`
-#### `@over`
-#### `@under`
+this controls turning the lights off and on.
+```
+'same as @isdark 1
+@isdark
+
+'after turning isdark on, this
+'turns the lights back on
+@isdark 0
+```
+
+#### `@startx` `@starty`
+setting these will tell the system what position to default the players to
+```
+'players will try and spawn at 4,4 when spawning on this board
+@startx 4
+@starty 4
+```
+
 #### `@exitnorth`
 #### `@exitsouth`
 #### `@exitwest`
@@ -17,3 +43,5 @@ board codepages describe a 60x25 area of chars. a board is composed of terrain, 
 #### `@timelimit`
 #### `@restartonzap` 
 #### `@maxplayershots` 
+#### `@over`
+#### `@under`
