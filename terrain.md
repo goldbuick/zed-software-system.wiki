@@ -38,6 +38,16 @@ this sets the bg color of the char. 0-15
 ```
 
 #### `@isdestructible`
+terrain can be breakable by bullets with this stat set.
+```
+'same as @isdestructible 1
+@isdestructible
+
+'after turning isdestructible on, this
+'turns it off
+@isdestructible 0
+```
+
 #### `@iswalkable` 
 #### `@isswimable` 
 #### `@issolid`
