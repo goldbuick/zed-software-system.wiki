@@ -5,9 +5,26 @@ object codepages describe the main motile unit of zed.cafe. as a dev you can cre
 
 # stats
 #### `@[name of object]`
+the default kind of codepage is a board object element. so `@object ham` is the same as `@ham` 
+
 #### `@char`
+this controls which ascii char is used for the element. 0-255
+```
+@char 3
+```
+
 #### `@color`
+this sets the fg color of the char. 0-15
+```
+@color 15
+```
+
 #### `@bg`
+this sets the bg color of the char. 0-15
+```
+@bg 0
+```
+
 #### `@cycle`
 #### `@p1` `@p2` `@p3`
 #### `@light`
