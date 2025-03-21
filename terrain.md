@@ -3,11 +3,10 @@
 
 <img width="48" alt="image" src="https://github.com/user-attachments/assets/e8d0807a-7022-4a76-81cd-334aafeb4c64" />
 
-
 # stats
+
 #### `@terrain [name of terrain]`
 you use `@terrain` to signal that this is a terrain codepage. and the remainder or the line is used for the name.
-
 ```
 'sets name to "damp wall"
 @terrain damp wall
@@ -49,5 +48,23 @@ terrain can be breakable by bullets with this stat set.
 ```
 
 #### `@iswalkable` 
+terrain can be moved over by walking and bullet elements with this stat set.
+```
+'switch collision to WALK
+@iswalkable
+```
+
 #### `@isswimable` 
+terrain can be moved over by swimming and bullet elements with this stat set.
+```
+'switch collision to SWIM
+@isswimable
+```
+
 #### `@issolid`
+terrain cannot be moved over by object elements with this stat set.
+with this stat set terrain will block light.
+```
+'switch collision to SOLID
+@issolid
+```
