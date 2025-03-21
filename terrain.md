@@ -47,14 +47,14 @@ terrain can be breakable by bullets with this stat set.
 @isdestructible 0
 ```
 
-#### `@iswalkable` 
+#### `@iswalk` `@iswalkable` 
 terrain can be moved over by walking and bullet elements with this stat set.
 ```
 'switch collision to WALK
 @iswalkable
 ```
 
-#### `@isswimable` 
+#### `@isswim` `@isswimable` 
 terrain can be moved over by swimming and bullet elements with this stat set.
 ```
 'switch collision to SWIM
