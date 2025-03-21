@@ -55,6 +55,36 @@ when the lights are out on a board, object elements can emit light. 0-10
 ```
 
 #### `@ispushable`
+with this stat set, object elements will be movable by other objects walking into them.
+```
+'enable being pushed
+@ispushable
+
+'disable being pushed
+@ispushable 0
+```
+
 #### `@isdestructible`
+object can be breakable by bullets with this stat set.
+```
+'same as @isdestructible 1
+@isdestructible
+
+'after turning isdestructible on, this
+'turns it off
+@isdestructible 0
+```
+
 #### `@iswalk` `@iswalking`
+object can only move over terrain marked with `@iswalk` with this stat set.
+```
+'switch collision to WALK
+@iswalking
+```
+
 #### `@isswim` `@isswimming`
+object can only move over terrain marked with `@isswim` with this stat set.
+```
+'switch collision to SWIM
+@isswimming
+```
