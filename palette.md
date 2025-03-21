@@ -5,4 +5,22 @@ zed.cafe's palette is 16 color 0-15. the default palette is the same palette fro
 
 # stats
 #### `@palette [name of palette]`
+you use `@palette` to signal that this is a palette codepage. and the remainder or the line is used for the name.
 
+```
+'sets name to "mid day"
+@palette mid day
+
+'sets name to "fullbright"
+@palette fullbright
+
+'sets name to "before the storm"
+@palette before the storm
+```
+
+future thoughts: could we define palette colors via stats ??
+```
+@palette mid day
+@color0 000000
+@color1 0000FF
+```
