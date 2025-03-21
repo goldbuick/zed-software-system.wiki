@@ -25,12 +25,13 @@ with these range of stats you can alter the colors of the palette.
 @color0 #000000
 @color1 #0000ff
 ```
+
 it can be a CSS-style string. for example:
 ```
-rgb(250, 0,0)
-rgb(100%,0%,0%)
-hsl(0, 100%, 50%)
-#ff0000
-#f00
-red
+@color0 rgb(250, 0,0)
+@color1 rgb(100%,0%,0%)
+@color2 hsl(0, 100%, 50%)
+@color3 #ff0000
+@color4 #f00
+@color5 red
 ```
