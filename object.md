@@ -54,8 +54,6 @@ when the lights are out on a board, object elements can emit light. 0-10
 @light 1
 ```
 
-#### `@stepx`
-#### `@stepy`
 #### `@ispushable`
 #### `@isdestructible`
 #### `@iswalk` `@iswalking`
