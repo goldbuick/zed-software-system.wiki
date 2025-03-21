@@ -18,9 +18,19 @@ you use `@palette` to signal that this is a palette codepage. and the remainder 
 @palette before the storm
 ```
 
-future thoughts: could we define palette colors via stats ??
+#### `@color0` ... `@color15`
+with these range of stats you can alter the colors of the palette.
 ```
 @palette mid day
-@color0 000000
-@color1 0000FF
+@color0 #000000
+@color1 #0000ff
+```
+it can be a CSS-style string. for example:
+```
+rgb(250, 0,0)
+rgb(100%,0%,0%)
+hsl(0, 100%, 50%)
+#ff0000
+#f00
+red
 ```
