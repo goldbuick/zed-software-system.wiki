@@ -5,4 +5,17 @@ zed.cafe's charset is 256 ascii characters. the default charset is the same char
 
 # stats
 #### `@charset [name of charset]`
+you use `@charset` to signal that this is a charset codepage. and the remainder or the line is used for the name.
+
+```
+'sets name to "dark castle"
+@charset dark castle
+
+'sets name to "retroblast"
+@charset retroblast
+
+'sets name to "very old chars"
+@charset very old chars
+```
+
 
