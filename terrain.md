@@ -1,12 +1,12 @@
 # description
-...
+terrain codepages describe non-moving board elements. used to create walls, water, scenery, etc...
 
 <img width="48" alt="image" src="https://github.com/user-attachments/assets/e8d0807a-7022-4a76-81cd-334aafeb4c64" />
 
 # stats
 
 #### `@terrain [name of terrain]`
-you use `@terrain` to signal that this is a terrain codepage. and the remainder or the line is used for the name.
+you use `@terrain` to signal that this is a terrain codepage. and the remainder of the line is used for the name.
 ```
 'sets name to "damp wall"
 @terrain damp wall
