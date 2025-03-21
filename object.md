@@ -26,6 +26,12 @@ this sets the bg color of the char. 0-15
 ```
 
 #### `@cycle`
+changes the frequency of execution. 1-255 default is 3
+```
+'this object ticks once per second
+@cycle 15
+```
+
 #### `@p1` `@p2` `@p3`
 #### `@light`
 #### `@stepx`
