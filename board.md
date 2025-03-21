@@ -36,12 +36,38 @@ setting these will tell the system what position to default the players to
 @starty 4
 ```
 
-#### `@exitnorth`
-#### `@exitsouth`
-#### `@exitwest`
-#### `@exiteast`
+#### `@title`
+sometimes we use stats to connect things together. the system finds a board to spawn players on by listing all the board codepages with the `@title` stat.
+
+#### `@exitnorth` `@exitsouth` `@exitwest` `@exiteast`
+players are able move to other boards when these exit stats are set. these function the same way we get a `@title` board. we look for a board with a matching stat and then move the player to the board.
+
+```
+@board the upper floor
+@floor2
+
+@exitsouth floor1
+```
+
+```
+@board the lower floor
+@floor1
+
+@exitnorth floor2
+```
+
 #### `@timelimit`
+todo
+
 #### `@restartonzap` 
+todo
+
 #### `@maxplayershots` 
+todo
+
 #### `@over`
+todo
+
 #### `@under`
+todo
+
