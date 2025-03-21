@@ -6,9 +6,37 @@
 
 # stats
 #### `@terrain [name of terrain]`
+you use `@terrain` to signal that this is a terrain codepage. and the remainder or the line is used for the name.
+
+```
+'sets name to "damp wall"
+@terrain damp wall
+
+'sets name to "forest"
+@terrain forest
+
+'sets name to "broken wall trap"
+@charset broken wall trap
+```
+
 #### `@char`
+this controls which ascii char is used for the element. 0-255
+```
+@char 3
+```
+
 #### `@color`
+this sets the fg color of the char. 0-15
+```
+@color 15
+```
+
 #### `@bg`
+this sets the bg color of the char. 0-15
+```
+@bg 0
+```
+
 #### `@isdestructible`
 #### `@iswalkable` 
 #### `@isswimable` 
