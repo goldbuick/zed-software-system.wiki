@@ -33,6 +33,13 @@ changes the frequency of execution. 1-255 default is 3
 ```
 
 #### `@p1` `@p2` `@p3`
+these supply objects with generic local variables to use. you do not have to define these stats to use them in your code. but you can default their value to something by defining it.
+```
+@p1 happy
+@p2 100
+@p3 -5
+```
+
 #### `@light`
 #### `@stepx`
 #### `@stepy`
