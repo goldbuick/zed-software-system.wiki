@@ -41,6 +41,19 @@ these supply objects with generic local variables to use. you do not have to def
 ```
 
 #### `@light`
+when the lights are out on a board, object elements can emit light. 0-10
+```
+'this sets the light radius to 5
+@light 5
+
+'this sets the light off
+@light 0
+
+'this sets the light radius to 1
+'a radius of 1 means only the object char is visible
+@light 1
+```
+
 #### `@stepx`
 #### `@stepy`
 #### `@ispushable`
