@@ -48,7 +48,8 @@ kaboom
 ```
 
 #### `!<target> select <text1> <value1> [<text2> <value2>];[Label]` select
-this will show the current value of <target>, if <target> is a stat, it will show the value of the stat.
+this will show the current value of <target>.
+if <target> is a stat, it will show the value of the stat.
 if <target> is a flag, it will show the avlue of the stat.
 players can also cycle through the different values specified by the select hyperlink.
 ```
@@ -56,5 +57,20 @@ players can also cycle through the different values specified by the select hype
 #end
 ```
 
+#### `!<target> number [min] [max;[Label]` select
+this will show the current value of <target>.
+if <target> is a stat, it will show the value of the stat.
+if <target> is a flag, it will show the avlue of the stat.
+players can also cycle through the different values specified by the select hyperlink.
+```
+'valid range 0 - 31
+!p1 number;Wiggle factor
+
+'valid range 0 - 3
+!p1 number 3;Wiggle factor
+
+'valid range 10 - 20
+!p1 number 10 20;Wiggle factor
+```
 
 
