@@ -9,18 +9,33 @@ this will list some basic cli helper commands
 
 #### `#books`
 prints out all current books in memory.
-also affords you creating a new book.
+also affords you to create a new book.
 
 #### `#pages`
 will list out the codepages of the currently running book.
 the list is clickable hyperlinks that will open the code editor for the given codepage. 
 
 #### `#trash`
-#### `#save`
+creates a list of hyperlinks to delete books and/or pages out of memory.
+
+#### `#save` Ctrl/CMD+s
+saves current state to the #url.
+
 #### `#share`
+creates clickable shortened #url to the current state.
+will also print out a QR code that you can use to open the #url on your phone.
+
 #### `#dev`
-#### `#fork`
+changes the engine clock such that loaders and cli commands still run. however any object board elements are not run. this is close to starting the game in a paused state.
+
+#### `#fork` Ctrl/CMD+f
+instead of messing up your own state, use `#fork` to copy the current state into a new tab! fork, then try out your code to see if it works? then when you know the outcome, you can close the forked tab to discard the changes you made to the state.
+
 #### `#restart`
+sometimes it is useful to dump all the flags that are stored in a book. this is like reseting all the variables in the game. you will need to refresh the page after invoking `#restart`
+
 #### `#nuke`
+when the urge to start from a blank slate hits. use `#nuke` you get a short countdown, and then a page refresh with a blank #url.
+
 #### `#gadget`
 #### `#joincode`
