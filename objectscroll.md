@@ -3,6 +3,7 @@ running object elements in zed.cafe can create rows of text and hyperlinks.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/e00c0c6b-80f7-4938-9a84-d7fe2a9f09a8" />
 
+the code below produces the scroll above.
 ```
 @andy
 @cycle 1
@@ -24,3 +25,12 @@ running object elements in zed.cafe can create rows of text and hyperlinks.
 ### `text $formatting` 
 
 ### `!hyperlinks`
+basic hyperlink, a clickable row that sends a message.
+```
+!explode;Explode!!!!!
+#end
+:explode
+```
+
+
+
