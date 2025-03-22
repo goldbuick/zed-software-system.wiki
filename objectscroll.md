@@ -61,7 +61,6 @@ players can also cycle through the different values specified by the select hype
 this will show the current value of target.
 if target is a stat, it will show the value of the stat.
 if target is a flag, it will show the value of the stat.
-players can also cycle through the different values specified by the select hyperlink.
 ```
 'valid range 0 - 31
 !p1 number;Wiggle factor
@@ -71,6 +70,14 @@ players can also cycle through the different values specified by the select hype
 
 'valid range 10 - 20
 !p1 number 10 20;Wiggle factor
+```
+
+#### `!<target> text;[Label]`
+this will show the current value of target.
+if target is a stat, it will show the value of the stat.
+if target is a flag, it will show the value of the stat.
+```
+!p1 text;Secret name
 ```
 
 
