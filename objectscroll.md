@@ -80,4 +80,12 @@ if target is a flag, it will show the value of the stat.
 !p1 text;Secret name
 ```
 
+#### `!copyit <content>;[Label]`
+when a user activates a copyit hyperlink it copies the given content into your clipboard.
+```
+!copyit just some random text;Secret message
+```
+
+
+
 
