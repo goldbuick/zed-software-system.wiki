@@ -1,5 +1,5 @@
 # description
-some commands are only designed to be run from the terminal.
+some commands are only designed to be run from the terminal. they are primarily used to manage game state, add/edit codepages.
 
 ![](https://github.com/goldbuick/zed-software-system/blob/main/rez/page-list-terminal.png)
 
