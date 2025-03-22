@@ -25,11 +25,26 @@ the code below produces the scroll above.
 ### `text $formatting` 
 
 ### `!hyperlinks`
-basic hyperlink, a clickable row that sends a message.
+
+#### `!<target>;[Label]` basic
+a clickable row that sends a message.
 ```
 !explode;Explode!!!!!
 #end
 :explode
+kaboom
+#die
+```
+
+#### `!<target> <hotkey>;[Label]` hotkey
+a clickable row that sends a message.
+affords you assigning a hotkey that sends the same message.
+```
+!explode ctrl+e;Explode!!!!!
+#end
+:explode
+kaboom
+#die
 ```
 
 
