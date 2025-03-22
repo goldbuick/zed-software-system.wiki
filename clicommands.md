@@ -5,10 +5,16 @@ some commands are only designed to be run from the terminal. they are primarily 
 
 # features
 #### `#help`
-this list some basic cli helper commands
+this will list some basic cli helper commands
 
 #### `#books`
+prints out all current books in memory.
+also affords you creating a new book.
+
 #### `#pages`
+will list out the codepages of the currently running book.
+the list is clickable hyperlinks that will open the code editor for the given codepage. 
+
 #### `#trash`
 #### `#save`
 #### `#share`
