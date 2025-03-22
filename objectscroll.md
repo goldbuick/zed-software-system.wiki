@@ -36,15 +36,24 @@ kaboom
 #die
 ```
 
-#### `!<target> <hotkey>;[Label]` hotkey
+#### `!<target> hotkey <hotkey>;[Label]` hotkey
 a clickable row that sends a message.
 affords you assigning a hotkey that sends the same message.
 ```
-!explode ctrl+e;Explode!!!!!
+!explode hotkey ctrl+e;Explode!!!!!
 #end
 :explode
 kaboom
 #die
+```
+
+#### `!<target> select <text1> <value1> [<text2> <value2>];[Label]` select
+this will show the current value of <target>, if <target> is a stat, it will show the value of the stat.
+if <target> is a flag, it will show the avlue of the stat.
+players can also cycle through the different values specified by the select hyperlink.
+```
+!p1 select sleepy 1 awake 2 angry 3 ultra 4;How angry???
+#end
 ```
 
 
