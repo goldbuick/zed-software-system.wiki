@@ -26,7 +26,7 @@ the code below produces the scroll above.
 
 ### `!hyperlinks`
 
-#### `!<target>;[Label]` basic
+#### `!<target>;[Label]`
 a clickable row that sends a message.
 ```
 !explode;Explode!!!!!
@@ -36,7 +36,7 @@ kaboom
 #die
 ```
 
-#### `!<target> hotkey <hotkey>;[Label]` hotkey
+#### `!<target> hotkey <hotkey>;[Label]`
 a clickable row that sends a message.
 affords you assigning a hotkey that sends the same message.
 ```
@@ -47,7 +47,7 @@ kaboom
 #die
 ```
 
-#### `!<target> select <text1> <value1> [<text2> <value2>];[Label]` select
+#### `!<target> select <text1> <value1> [<text2> <value2>];[Label]`
 this will show the current value of <target>.
 if <target> is a stat, it will show the value of the stat.
 if <target> is a flag, it will show the avlue of the stat.
@@ -57,7 +57,7 @@ players can also cycle through the different values specified by the select hype
 #end
 ```
 
-#### `!<target> number [min] [max;[Label]` select
+#### `!<target> number [min] [max;[Label]`
 this will show the current value of <target>.
 if <target> is a stat, it will show the value of the stat.
 if <target> is a flag, it will show the avlue of the stat.
