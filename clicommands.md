@@ -5,6 +5,8 @@ some commands are only designed to be run from the terminal. they are primarily 
 
 # features
 #### `#help`
+this list some basic cli helper commands
+
 #### `#books`
 #### `#pages`
 #### `#trash`
