@@ -86,6 +86,12 @@ when a user activates a copyit hyperlink it copies the given content into your c
 !copyit just some random text;Secret message
 ```
 
+#### `!openit <content>;[Label]`
+when a user activates a openit hyperlink it opens the given url in a new browser tab.
+```
+!openit https://google.com;Doot
+```
+
 
 
 
