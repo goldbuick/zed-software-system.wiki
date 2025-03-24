@@ -6,6 +6,9 @@ the codepage editor is designed for primarily keyboard input. also features code
 
 # features
 ### title marquee
+
+<img width="1144" alt="image" src="https://github.com/user-attachments/assets/a69694e8-69f6-4e3a-aeff-175c5c331726" />
+
 ### undo/redo
 ### keyboard shortcuts 
 ### multiplayer edit
