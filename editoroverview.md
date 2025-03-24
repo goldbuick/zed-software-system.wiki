@@ -18,5 +18,22 @@ here is an example title, `[object] player - violetcoatsgreet`
 `violetcoatsgreet` is the **book** of codepage is found in.
 
 ### undo/redo
+the code editor has undo/redo history. however if you refresh the page, the undo/redo history will be lost.
+
 ### keyboard shortcuts 
+* esc/cancel - CLOSE
+* tab - CHANGE LAYOUT 
+* hold shift - SELECT TEXT
+* alt+up/down - JUMP 10 LINES
+* alt+left/right - JUMP 10 COLS
+* ctrl+up/down - JUMP TOP/BOTTOM
+* ctrl+left/right - JUMP TO START/END OF LINE 
+* ctrl+a - SELECT ALL 
+* ctrl+c - COPY  
+* ctrl+x - CUT  
+* ctrl+v - PASTE  
+* ctrl+z - UNDO   
+* ctrl+y - REDO  
+* ctrl+p - TEST SELECTED CODE  
+
 ### multiplayer edit
