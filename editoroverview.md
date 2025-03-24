@@ -2,7 +2,7 @@
 
 the codepage editor is designed for primarily keyboard input. also features code coloring according to zss syntax for an improved developer experience.
 
-![](https://github.com/goldbuick/zed-software-system/raw/refs/heads/main/rez/codepage-terminal.png)
+<img width="1255" alt="image" src="https://github.com/user-attachments/assets/7da0593a-c233-470a-a1a0-ff041a9695e7" />
 
 # features
 ### title marquee
