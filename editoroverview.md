@@ -6,8 +6,10 @@ the codepage editor is designed for primarily keyboard input. also features code
 
 # features
 ### title marquee
-
 <img width="1144" alt="image" src="https://github.com/user-attachments/assets/a69694e8-69f6-4e3a-aeff-175c5c331726" />
+this shows a scrolling list of keyboard shortcuts.
+the title marquee also shows the codepage you are editing. 
+`[object] player - violetcoatsgreet` [object] is the *type* of codepage being edited.
 
 ### undo/redo
 ### keyboard shortcuts 
