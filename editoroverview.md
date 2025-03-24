@@ -11,7 +11,10 @@ the codepage editor is designed for primarily keyboard input. also features code
 
 this shows a scrolling list of keyboard shortcuts.
 the title marquee also shows the codepage you are editing. 
-`[object] player - violetcoatsgreet` `[object]` is the **type** of codepage being edited.
+here is an example title, `[object] player - violetcoatsgreet` 
+`[object]` is the **type** of codepage being edited.
+`player` is the **name** of codepage being edited.
+`violetcoatsgreet` is the **book** of codepage is found in.
 
 ### undo/redo
 ### keyboard shortcuts 
