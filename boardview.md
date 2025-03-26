@@ -10,3 +10,5 @@ focus will remain on the player and pan accordingly to keep the player visible.
 ### object layer
 
 ### lighting layer
+
+![image](https://github.com/user-attachments/assets/1d7915d6-0adb-4c90-8ebf-a597916042bf)
