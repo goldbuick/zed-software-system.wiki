@@ -24,7 +24,15 @@ the code below produces the scroll above.
 # features
 ### `text $formatting` 
 
-todo ...
+`$` we used to use the $ sign to denote centering a line of text in ZZT scrolls.
+right now zed.cafe does not support this but plans to.
+when it comes to zed.cafe it treats the `$` as a mechanism for outputting special values.
+
+`$color` we can customize the color of the text
+
+`$<0-255>` we can inject ascii characters into the text
+
+`$<name of flag|stat>` we can also output the value of a flag, or one of the p1, p2, etc... stats.
 
 ### `!hyperlinks`
 
