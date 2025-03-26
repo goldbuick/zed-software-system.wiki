@@ -35,3 +35,5 @@ the code editor has undo/redo history. however if you refresh the page, the undo
 * ctrl+z - UNDO   
 * ctrl+y - REDO  
 * ctrl+p - TEST SELECTED CODE  
+* ctrl+e - COPY CODEPAGE TO CLIPBOARD AS JSON
+
