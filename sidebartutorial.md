@@ -41,6 +41,9 @@ update your board codepage to include a `@title` stat
 ```
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/225bbd3d-6179-48b8-b994-8890aeee2a7e" />
+
+you should see a single char, this is the default look for object elements.
 
 ### adding to the sidebar
 
