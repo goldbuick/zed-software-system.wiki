@@ -34,6 +34,13 @@ use the terminal to create new codepages:
 ```
 @board test land
 ```
+update your board codepage to include a `@title` stat
+```
+@board test land
+@title
+```
+hit ctrl+s to save, and then ctrl+r to refresh the page.
+
 
 ### adding to the sidebar
 
