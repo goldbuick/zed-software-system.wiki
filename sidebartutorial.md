@@ -14,5 +14,7 @@ this is for you to use as a working reference while you follow the tutorial.
 
 ![image](https://github.com/user-attachments/assets/de908f87-12cc-4e94-a069-65d612a345ca)
 
+![image](https://github.com/user-attachments/assets/1a722816-3aec-4d6f-852f-414795799ffa)
+
 
 ### hiding the sidebar
