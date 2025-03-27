@@ -9,7 +9,7 @@ by the end of the tutorial you should end up with a book like the finished examp
 
 # sections
 ### what is the sidebar?
-we get the concept of the sidebar from the blue menu area from ZZT.
+we get the concept of the sidebar from the blue menu area from ZZT. it is a space that shows hotkeys and player information.
 
 ![image](https://github.com/user-attachments/assets/de908f87-12cc-4e94-a069-65d612a345ca)
 
