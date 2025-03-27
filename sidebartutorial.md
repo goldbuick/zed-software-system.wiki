@@ -1,8 +1,5 @@
 # description
-
-
-![image](https://github.com/user-attachments/assets/de908f87-12cc-4e94-a069-65d612a345ca)
-
+this is a short tutorial on how to create quick ui for your game on zed.cafe.
 
 <img width="1263" alt="image" src="https://github.com/user-attachments/assets/df1f8091-a532-49d3-a0c3-8432ddc3a654" />
 
@@ -10,6 +7,11 @@ tl;dr link to a finished example https://bytes.zed.cafe/msbRlwl7.
 this is for you to use as a working reference while you follow the tutorial.
 
 # sections
+### what is the sidebar?
+we get the concept of the sidebar from the blue menu area from ZZT.
+
+![image](https://github.com/user-attachments/assets/de908f87-12cc-4e94-a069-65d612a345ca)
+
 ### default sidebar
 
 ![image](https://github.com/user-attachments/assets/1d27a0f0-bc08-4c1b-9247-2a43b88aca81)
