@@ -25,6 +25,9 @@ to do this you need at least two codepages:
 * `@player`
 * `@board any name will work`
 
+<img width="1312" alt="image" src="https://github.com/user-attachments/assets/f3dbdf4d-6d35-447b-87e3-33b16eb04125" />
+
+
 ### adding to the sidebar
 
 ![image](https://github.com/user-attachments/assets/1a722816-3aec-4d6f-852f-414795799ffa)
