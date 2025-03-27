@@ -8,6 +8,9 @@ this is for you to use as a working reference while you follow the tutorial.
 # sections
 ### default sidebar
 
+![image](https://github.com/user-attachments/assets/1d27a0f0-bc08-4c1b-9247-2a43b88aca81)
+
+
 ### adding to the sidebar
 
 ### hiding the sidebar
