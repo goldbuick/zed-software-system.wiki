@@ -60,7 +60,7 @@ kaboom
 #### `!<target> select <text1> <value1> [<text2> <value2>];[Label]`
 this will show the current value of target.
 if target is a stat, it will show the value of the stat.
-if target is a flag, it will show the value of the stat.
+if target is a flag, it will show the value of the flag.
 players can also cycle through the different values specified by the select hyperlink.
 ```
 !p1 select sleepy 1 awake 2 angry 3 ultra 4;How angry???
@@ -70,7 +70,7 @@ players can also cycle through the different values specified by the select hype
 #### `!<target> number [min] [max];[Label]`
 this will show the current value of target.
 if target is a stat, it will show the value of the stat.
-if target is a flag, it will show the value of the stat.
+if target is a flag, it will show the value of the flag.
 ```
 'valid range 0 - 31
 !p1 number;Wiggle factor
@@ -85,7 +85,7 @@ if target is a flag, it will show the value of the stat.
 #### `!<target> text;[Label]`
 this will show the current value of target.
 if target is a stat, it will show the value of the stat.
-if target is a flag, it will show the value of the stat.
+if target is a flag, it will show the value of the flag.
 ```
 !p1 text;Secret name
 ```
