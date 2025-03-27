@@ -5,6 +5,7 @@ this is a short tutorial on how to create quick ui for your game on zed.cafe.
 
 tl;dr link to a finished example https://bytes.zed.cafe/msbRlwl7.
 this is for you to use as a working reference while you follow the tutorial.
+by the end of the tutorial you should end up with a book like the finished example 👍🏻 
 
 # sections
 ### what is the sidebar?
