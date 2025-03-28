@@ -40,10 +40,26 @@ update your board codepage to include a `@title` stat
 @title
 ```
 hit ctrl+s to save, and then ctrl+r to refresh the page.
+you should see a single char, this is the default look for object elements.
 
 <img width="1273" alt="image" src="https://github.com/user-attachments/assets/225bbd3d-6179-48b8-b994-8890aeee2a7e" />
+you'll notice that even though we can now see the boardview and the player, we are unable to move.
 
-you should see a single char, this is the default look for object elements.
+to fix this update your player codepage to include `@stats` and movement code.
+open the terminal by typing `?` and use `#pages` to list codepages and update your player codepage to:
+```
+@player
+@char 2
+@color 11
+@cycle 1
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+```
 
 ### adding to the sidebar
 
