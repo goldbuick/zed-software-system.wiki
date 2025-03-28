@@ -91,5 +91,9 @@ open the terminal by typing `?` and use `#pages` to list codepages and update yo
 #done
 #think
 ```
+hit ctrl+s to save, and then ctrl+r to refresh the page.
+
+![image](https://github.com/user-attachments/assets/add67829-fc29-49be-ad69-3f5eca7761cb)
+
 
 ### hiding the sidebar
