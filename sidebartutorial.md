@@ -96,5 +96,9 @@ hit ctrl+s to save, and then ctrl+r to refresh the page.
 ![image](https://github.com/user-attachments/assets/add67829-fc29-49be-ad69-3f5eca7761cb)
 
 one of the things to expect is crashes when changing code while things are running.
+when you encounter crashes with your player, running `#endgame` from the terminal will restart your player.
+
+![image](https://github.com/user-attachments/assets/ddcff63a-da48-42f9-9744-47ea264ffd33)
+after running `#endgame` you should be able to move around *AND* have a sidebar.
 
 ### hiding the sidebar
