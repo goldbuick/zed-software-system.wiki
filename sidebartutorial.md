@@ -61,6 +61,10 @@ open the terminal by typing `?` and use `#pages` to list codepages and update yo
 #think
 ```
 
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
+you should now be able to use the arrow keys to move around and your player should now be cyan
+https://bytes.zed.cafe/PrAQt4i8 
+
 ### adding to the sidebar
 
 ![image](https://github.com/user-attachments/assets/1a722816-3aec-4d6f-852f-414795799ffa)
