@@ -60,6 +60,7 @@ open the terminal by typing `?` and use `#pages` to list codepages and update yo
 #done
 #think
 ```
+hit ctrl+s to save, and then ctrl+r to refresh the page.
 
 <img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
 you should now be able to use the arrow keys to move around and your player should now be cyan
