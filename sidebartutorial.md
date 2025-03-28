@@ -64,11 +64,16 @@ hit ctrl+s to save, and then ctrl+r to refresh the page.
 
 <img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
 you should now be able to use the arrow keys to move around and your player should now be cyan
+
 https://bytes.zed.cafe/PrAQt4i8 
 
-### adding to the sidebar
+### adding a sidebar
+when an object element has lines of text and hyperlinks it creates a scroll for the player to interact with.
+we are able to add a sidebar when the player element's code has lines of text and hyperlinks.
 
 ![image](https://github.com/user-attachments/assets/1a722816-3aec-4d6f-852f-414795799ffa)
+
+open the terminal by typing `?` and use `#pages` to list codepages and update your player codepage to:
 
 
 ### hiding the sidebar
