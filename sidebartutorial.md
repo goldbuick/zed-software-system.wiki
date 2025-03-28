@@ -74,6 +74,22 @@ we are able to add a sidebar when the player element's code has lines of text an
 ![image](https://github.com/user-attachments/assets/1a722816-3aec-4d6f-852f-414795799ffa)
 
 open the terminal by typing `?` and use `#pages` to list codepages and update your player codepage to:
-
+```
+@player
+@char 2
+@color 11
+@cycle 1
+"
+" example 
+"   sidebar
+"
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+```
 
 ### hiding the sidebar
