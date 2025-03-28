@@ -101,4 +101,29 @@ when you encounter crashes with your player, running `#endgame` from the termina
 ![image](https://github.com/user-attachments/assets/ddcff63a-da48-42f9-9744-47ea264ffd33)
 after running `#endgame` you should be able to move around *AND* have a sidebar.
 
+### updating the sidebar
+let's add a simple hotkey to our sidebar. open your player codepage and update it to:
+```
+@player
+@char 2
+@color 11
+@cycle 1
+"
+" example 
+"   sidebar
+"
+!hideit hotkey h;hide it
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+```
+now after updating your player code, run `#endgame` from the terminal to see the hotkey on the sidebar.
+
+![image](https://github.com/user-attachments/assets/b72d091c-afdc-4828-a086-de324ed03635)
+
+
 ### hiding the sidebar
