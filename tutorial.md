@@ -11,6 +11,7 @@ by the end of the tutorial you should end up with a book like the finished examp
 
 ### terminology 
 
+
 ### first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url.
 
@@ -21,6 +22,8 @@ try it now! ctrl+s
 you should see a message like 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/f920926b-932f-44f9-be99-7ac5c28c3cfb" />
 wrote X number of chars + an abbreviation of the data saved to the url.
+
+the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
 
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages.
