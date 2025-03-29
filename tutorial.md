@@ -1,7 +1,7 @@
 # description
 this is a starter tutorial on how to get a player moving around on the screen!
 
-tl;dr link to a finished example https://bytes.zed.cafe/Frtgcnkh. 
+tl;dr link to a finished example https://bytes.zed.cafe/PrAQt4i8. 
 this is for you to use as a working reference while you follow the tutorial.
 by the end of the tutorial you should end up with a book like the finished example 👍🏻 
 
@@ -30,12 +30,37 @@ the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI
 in order to have a player moving around on the board we need at least two codepages.
 
 <img width="1312" alt="image" src="https://github.com/user-attachments/assets/f3dbdf4d-6d35-447b-87e3-33b16eb04125" />
-
-use the terminal to create new codepages:
+if you have closed the terminal, open the terminal by typing `?`and create two new codepages:
 ```
 @player
 ```
 ```
 @board test land
 ```
+hit ctrl+s to save, and then ctrl+r to refresh the page.
+you should see a single char, this is the default look for object elements.
 
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/225bbd3d-6179-48b8-b994-8890aeee2a7e" />
+you'll notice that even though we can now see the boardview and the player, we are unable to move.
+
+to fix this update your player codepage to include `@stats` and movement code.
+open the terminal by typing `?` and use `#pages` to list codepages and update your player codepage to:
+```
+@player
+@char 2
+@color 11
+@cycle 1
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+```
+hit ctrl+s to save, and then ctrl+r to refresh the page.
+
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
+you should now be able to use the arrow keys to move around and your player should now be cyan
+
+https://bytes.zed.cafe/PrAQt4i8 
