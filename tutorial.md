@@ -30,13 +30,15 @@ the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI
 in order to have a player moving around on the board we need at least two codepages.
 
 <img width="1312" alt="image" src="https://github.com/user-attachments/assets/f3dbdf4d-6d35-447b-87e3-33b16eb04125" />
-if you have closed the terminal, open the terminal by typing `?`and create two new codepages:
+if you have closed the terminal, open the terminal by typing `?` and create two new codepages:
+
 ```
 @player
 ```
 ```
 @board test land
 ```
+
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 you should see a single char, this is the default look for object elements.
 
