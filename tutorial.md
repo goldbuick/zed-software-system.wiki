@@ -11,6 +11,9 @@ by the end of the tutorial you should end up with a book like the finished examp
 
 ### terminology 
 
+### first steps
+one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url
+
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages:
 * `@player`
