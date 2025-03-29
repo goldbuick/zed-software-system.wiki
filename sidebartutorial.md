@@ -155,11 +155,11 @@ since the hyperlink's target is `hideit`, we add a `:hideit` label 👍🏻
 and to clear the sidebar in zed.cafe you send a single empty line of text.
 one of the simplest ways of doing this is with a blank double quote line.
 
-`#                          `
+`"                          `
 
 after adding the blank line we need to wait for the next tick.
 
-`?i#think`
+`?i#think` this will `idle` and then return to the main `#think` loop.
 
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 
