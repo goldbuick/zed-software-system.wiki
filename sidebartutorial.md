@@ -129,5 +129,26 @@ now after updating your player code, run `#endgame` from the terminal to see the
 note, the sidebar is present and the player is moveable.
 
 ### hiding the sidebar
-now that we have updated the sidebar we need to make the hotkey actually work!
-
+now that we have updated the sidebar we need to make the hotkey actually work! open your player codepage and update it to:
+```
+@player
+@char 2
+@color 11
+@cycle 1
+"
+" example 
+"   sidebar
+"
+!hideit hotkey h;hide it
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+:hideit
+"
+?i#think
+```
+since the hyperlink's target is `hideit`, we add a `:hideit` label 👍🏻 
