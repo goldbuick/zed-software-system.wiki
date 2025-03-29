@@ -23,11 +23,15 @@ you should see a message like
 wrote X number of chars + an abbreviation of the data saved to the url.
 
 ### updating the boardview
-in order to have a player moving around on the board we need at least two codepages:
+in order to have a player moving around on the board we need at least two codepages.
+
+<img width="1312" alt="image" src="https://github.com/user-attachments/assets/f3dbdf4d-6d35-447b-87e3-33b16eb04125" />
+
+use the terminal to create new codepages:
 ```
 @player
 ```
 ```
-@board any name will work
+@board test land
 ```
 
