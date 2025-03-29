@@ -163,5 +163,7 @@ after adding the blank line we need to wait for the next tick.
 
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 
-![image](https://private-user-images.githubusercontent.com/784069/427791575-4f964d2a-1406-4836-88cf-8de4e7699141.png)
+now trying pressing the H key! the sidebar should disappear and it should look like this:
+
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
 
