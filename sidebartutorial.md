@@ -167,3 +167,33 @@ now trying pressing the H key! the sidebar should disappear and it should look l
 
 <img width="1273" alt="image" src="https://github.com/user-attachments/assets/4f964d2a-1406-4836-88cf-8de4e7699141" />
 
+### showing the sidebar
+how do we get the sidebar back? one way is to run `#endgame`. but if we had a message we could send named `showit` since we already have a message called `hideit`. we could get the sidebar back! open your player codepage and update it to:
+```
+@player
+@char 2
+@color 11
+@cycle 1
+:showit
+"
+" example 
+"   sidebar
+"
+!hideit hotkey h;hide it
+:think
+#if inputmove do
+?inputmove
+#else do
+?i
+#done
+#think
+:hideit
+"
+?i#think
+```
+here we've added the `showit` label right after `@cycle`
+```
+@cycle 1
+:showit
+"
+```
