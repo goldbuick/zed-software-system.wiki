@@ -163,5 +163,5 @@ after adding the blank line we need to wait for the next tick.
 
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 
-![image](https://github.com/user-attachments/assets/ddcff63a-da48-42f9-9744-47ea264ffd33)
+![image](https://private-user-images.githubusercontent.com/784069/427791575-4f964d2a-1406-4836-88cf-8de4e7699141.png)
 
