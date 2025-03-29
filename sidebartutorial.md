@@ -206,3 +206,4 @@ you should expect to see sidebar again like this:
 
 ![image](https://github.com/user-attachments/assets/b72d091c-afdc-4828-a086-de324ed03635)
 
+and that's about it! you can think of the sidebar as a persistent side-scroll driven by the `@player` codepage.
