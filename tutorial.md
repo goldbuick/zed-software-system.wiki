@@ -14,7 +14,7 @@ todo: talk about how to open / close the terminal. what it means to run a cli `#
 
 ### terminology 
 
-todo: explain common words like, codepage, book, player, zzt, zss, cycle, commands, etc..
+todo: explain common words like, codepage, book, player, zzt, zss, cycle, stat vs flag, commands, etc..
 
 ### first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url.
@@ -45,6 +45,7 @@ if you have closed the terminal, open the terminal by typing `?` and create two 
 after creating a `@player` codepage and a `@board` codepage.
 we need to tell zed.cafe **where** to start the player.
 to do this update your board codepage to include a `@title` stat
+open the terminal by typing `?` and use `#pages` to list codepages and update your board codepage to:
 
 ```
 @board test land
