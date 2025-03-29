@@ -18,8 +18,6 @@ we get the concept of the sidebar from the blue menu area from ZZT. it is a spac
 when you are creating your book, things start out blank.
 so the default sidebar is actually NO SIDEBAR.
 
-![image](https://github.com/user-attachments/assets/1d27a0f0-bc08-4c1b-9247-2a43b88aca81)
-
 ### updating the boardview
 in order to have a sidebar we need a player moving around on the board.
 to do this you need at least two codepages:
