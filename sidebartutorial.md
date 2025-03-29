@@ -199,3 +199,6 @@ here we've added the `showit` label right after `@cycle`
 ```
 the next question to solve is how do we send the `showit` message to the player without a sidebar??
 
+<img width="1346" alt="image" src="https://github.com/user-attachments/assets/665d3aba-fdde-441f-b431-62ef6ba16a4c" />
+
+
