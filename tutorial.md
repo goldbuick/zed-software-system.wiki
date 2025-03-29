@@ -20,7 +20,7 @@ try it now! ctrl+s
 
 you should see a message like 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/f920926b-932f-44f9-be99-7ac5c28c3cfb" />
-...
+wrote X number of chars + an abbreviation of the data saved to the url.
 
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages:
