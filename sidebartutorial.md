@@ -152,3 +152,10 @@ now that we have updated the sidebar we need to make the hotkey actually work! o
 ?i#think
 ```
 since the hyperlink's target is `hideit`, we add a `:hideit` label 👍🏻 
+and to clear the sidebar in zed.cafe you send a single empty line of text.
+one of the simplest ways of doing this is with a blank double quote line.
+`#                          `
+hit ctrl+s to save, and then ctrl+r to refresh the page.
+
+![image](https://github.com/user-attachments/assets/ddcff63a-da48-42f9-9744-47ea264ffd33)
+
