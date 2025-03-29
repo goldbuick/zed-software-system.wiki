@@ -39,6 +39,15 @@ if you have closed the terminal, open the terminal by typing `?` and create two 
 @board test land
 ```
 
+after creating a `@player` codepage and a `@board` codepage.
+we need to tell zed.cafe **where** to start the player.
+to do this update your board codepage to include a `@title` stat
+
+```
+@board test land
+@title
+```
+
 hit ctrl+s to save, and then ctrl+r to refresh the page.
 you should see a single char, this is the default look for object elements.
 
