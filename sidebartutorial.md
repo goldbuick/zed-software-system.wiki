@@ -195,7 +195,7 @@ the next question to solve is how do we send the `showit` message to the player 
 
 <img width="1346" alt="image" src="https://github.com/user-attachments/assets/665d3aba-fdde-441f-b431-62ef6ba16a4c" />
 
-open the terminal by typing `?` and type `#showit`.
+open the terminal by typing `?` and run the command `#showit`.
 you should expect to see sidebar again like this:
 
 ![image](https://github.com/user-attachments/assets/b72d091c-afdc-4828-a086-de324ed03635)
