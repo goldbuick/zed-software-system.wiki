@@ -197,3 +197,5 @@ here we've added the `showit` label right after `@cycle`
 :showit
 "
 ```
+the next question to solve is how do we send the `showit` message to the player without a sidebar??
+
