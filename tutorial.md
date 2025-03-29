@@ -11,6 +11,7 @@ by the end of the tutorial you should end up with a book like the finished examp
 
 ### terminology 
 
+todo: explain common words like, codepage, book, player, zzt, zss, cycle, commands, etc..
 
 ### first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url.
