@@ -2,8 +2,6 @@
 this is a short tutorial on how to create quick ui for your game on zed.cafe.
 if you have not done so, it is recommended that you first do the starter [tutorial](tutorial).
 
-<img width="1263" alt="image" src="https://github.com/user-attachments/assets/df1f8091-a532-49d3-a0c3-8432ddc3a654" />
-
 tl;dr link to a finished example https://bytes.zed.cafe/msbRlwl7.
 this is for you to use as a working reference while you follow the tutorial.
 by the end of the tutorial you should end up with a book like the finished example 👍🏻 
