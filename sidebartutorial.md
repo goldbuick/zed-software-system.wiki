@@ -126,5 +126,8 @@ now after updating your player code, run `#endgame` from the terminal to see the
 
 ![image](https://github.com/user-attachments/assets/b72d091c-afdc-4828-a086-de324ed03635)
 
+note, the sidebar is present and the player is moveable.
 
 ### hiding the sidebar
+now that we have updated the sidebar we need to make the hotkey actually work!
+
