@@ -13,3 +13,15 @@
 #### `#bgplay`
 
 #### `#synth`
+
+#### `#echo`
+
+#### `#fcrush`
+
+#### `#phaser`
+
+#### `#reverb`
+
+#### `#distort`
+
+#### `#vibrato`
