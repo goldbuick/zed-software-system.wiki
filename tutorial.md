@@ -39,7 +39,11 @@ zss is zed.cafe's scripting language and is based on zzt-oop.
 stats are game element attributes. things like what color? what char? we have a standard set of built-in stats, but also support adding custom ones as well.
 
 #### flag
+flags are values held by players. things like health, ammo, etc..
+
 #### words
+we use words to describe values in zss, things like colors, directions, numbers and text.
+
 #### commands
 #### message
 #### player
