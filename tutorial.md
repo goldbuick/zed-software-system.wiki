@@ -9,7 +9,6 @@ by the end of the tutorial you should end up with a book like the finished examp
 ## starting screen
 <img width="1293" alt="image" src="https://github.com/user-attachments/assets/26da0090-877e-4ebe-8527-e17a52cd636e" />
 
-## first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url. try it now! ctrl+s.
 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/f920926b-932f-44f9-be99-7ac5c28c3cfb" />
