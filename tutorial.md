@@ -9,12 +9,21 @@ by the end of the tutorial you should end up with a book like the finished examp
 ### starting screen
 <img width="1293" alt="image" src="https://github.com/user-attachments/assets/26da0090-877e-4ebe-8527-e17a52cd636e" />
 
-### using the terminal
-todo: talk about how to open / close the terminal. what it means to run a cli `#command`.
-
 ### terminology 
 
-todo: explain common words like, codepage, book, player, zzt, zss, cycle, stat vs flag, commands, etc..
+#### codepage
+#### book
+#### zzt
+#### zss
+#### stat
+#### flag
+#### words
+#### commands
+#### message
+#### player
+
+### using the terminal
+todo: talk about how to open / close the terminal. what it means to run a cli `#command`.
 
 ### first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url.
@@ -32,6 +41,10 @@ the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI
 ### what is zss ?
 zss is zed.cafe's scripting language and it is based off of zzt-oop.
 for a very in depth reference for zzt-oop look here https://museumofzzt.com/article/view/747/zzt-oop-101/
+
+### learning zss syntax
+zss is based off of zzt-oop and extends the language with some quality of life improvements.
+
 
 https://en.wikibooks.org/wiki/ZZT-OOP/Syntax
 
