@@ -30,12 +30,14 @@ it holds both the code for and the state of the currently running software.
 
 #### zzt
 ZZT is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeney.
-
 https://en.wikipedia.org/wiki/ZZT
 
 #### zss
+zss is zed.cafe's scripting language and is based on zzt-oop.
 
 #### stat
+stats are game element attributes. things like what color? what char? we have a standard set of built-in stats, but also support adding custom ones as well.
+
 #### flag
 #### words
 #### commands
