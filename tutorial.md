@@ -30,7 +30,7 @@ a book is a collection of codepages, a human readable id, and persistent flags.
 it holds both the code for and the state of the currently running software. 
 
 #### zzt
-ZZT is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeny.
+ZZT is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeney.
 
 https://en.wikipedia.org/wiki/ZZT
 
