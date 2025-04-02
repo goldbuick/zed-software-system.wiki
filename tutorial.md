@@ -22,11 +22,17 @@ the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI
 we have a handful of topics on zed.cafe that we use to describe how things are setup and work.
 
 #### codepage
-a codepage is one of the basic building blocks of zed.cafe.
+a codepage is one of the basic building blocks of zed.cafe. it is a simple container of code + game data.
+what kind of game data is based on what the codepage describes.
 
 #### book
+a book is a collection of codepages, a human readable id, and persistent flags.
+it holds both the code for and the state of the currently running software. 
 
 #### zzt
+ZZT is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeny.
+
+https://en.wikipedia.org/wiki/ZZT
 
 #### zss
 
