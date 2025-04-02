@@ -19,11 +19,17 @@ you should see a message like wrote X number of chars + an abbreviation of the d
 the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
 
 ### terminology 
+we have a handful of topics on zed.cafe that we use to describe how things are setup and work.
 
 #### codepage
+a codepage is one of the basic building blocks of zed.cafe.
+
 #### book
+
 #### zzt
+
 #### zss
+
 #### stat
 #### flag
 #### words
@@ -40,6 +46,7 @@ for a very in depth reference for zzt-oop look here https://museumofzzt.com/arti
 
 ### learning zss syntax
 zss is based off of zzt-oop and extends the language with some quality of life improvements.
+
 #### stat
 #### text
 #### movement
