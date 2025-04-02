@@ -100,12 +100,24 @@ you should now be able to use the arrow keys to move around and your player shou
 https://bytes.zed.cafe/PrAQt4i8 
 
 ### adding a floor to the void
+```
+@terrain floor
+@iswalkable
+@char 176
+@color 6
+```
 
 ### sharing your work
+```
+#share
+```
 
 ### using gadget
+```
+#gadget
+```
 
-### what is a bullet ?
+### launching things
 
 ### target practice
 
