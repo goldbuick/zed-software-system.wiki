@@ -6,10 +6,10 @@ this is for you to use as a working reference while you follow the tutorial.
 by the end of the tutorial you should end up with a book like the finished example 👍🏻 
 
 # sections
-### starting screen
+## starting screen
 <img width="1293" alt="image" src="https://github.com/user-attachments/assets/26da0090-877e-4ebe-8527-e17a52cd636e" />
 
-### first steps
+## first steps
 one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it will update the data in the `#hash` part of the url. try it now! ctrl+s.
 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/f920926b-932f-44f9-be99-7ac5c28c3cfb" />
@@ -18,7 +18,7 @@ you should see a message like wrote X number of chars + an abbreviation of the d
 
 the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
 
-### terminology 
+## terminology 
 we have a handful of topics on zed.cafe that we use to describe how things are setup and work.
 
 #### codepage
