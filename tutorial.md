@@ -29,6 +29,12 @@ wrote X number of chars + an abbreviation of the data saved to the url.
 
 the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
 
+### what is zss ?
+zss is zed.cafe's scripting language and it is based off of zzt-oop.
+for a very in depth reference for zzt-oop look here https://museumofzzt.com/article/view/747/zzt-oop-101/
+
+https://en.wikibooks.org/wiki/ZZT-OOP/Syntax
+
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages.
 
