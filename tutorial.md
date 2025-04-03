@@ -134,3 +134,6 @@ https://bytes.zed.cafe/PrAQt4i8
 ```
 #share
 ```
+
+### extra credit
+links to other tutorials
