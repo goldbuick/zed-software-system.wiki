@@ -45,8 +45,13 @@ flags are values held by players. things like health, ammo, etc..
 we use words to describe values in zss, things like colors, directions, numbers and text.
 
 #### commands
+commands are used to make changes to the currently running software. things like changing board elements, sending a message, updating stats or flags.
+
 #### message
+we handle interactions between the game engine, and board elements through sending messages. when one board element bumps into another, we send a message as a response.
+
 #### player
+player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
 
 ### using the terminal
 todo: talk about how to open / close the terminal. what it means to run a cli `#command`.
