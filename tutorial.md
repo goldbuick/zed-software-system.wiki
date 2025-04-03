@@ -58,7 +58,7 @@ todo: talk about how to open / close the terminal. what it means to run a cli `#
 
 ### what is zss ?
 zss is zed.cafe's scripting language and it is based off of zzt-oop.
-for a very in depth reference for zzt-oop look here https://museumofzzt.com/article/view/747/zzt-oop-101/
+for a very in depth reference for zzt-oop look here https://apocalyptech.com/games/zzt/manual/langref.html
 
 ### learning zss syntax
 zss is based off of zzt-oop and extends the language with some quality of life improvements.
