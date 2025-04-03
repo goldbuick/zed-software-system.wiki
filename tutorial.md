@@ -134,32 +134,3 @@ https://bytes.zed.cafe/PrAQt4i8
 ```
 #share
 ```
-
-### using gadget
-```
-#gadget
-```
-
-### launching things
-talk about how @bullet and #shoot works
-
-### target practice
-understanding the messages sent when interacting with bullets
-
-### scroll dialogs
-show you how to create simple menus to interact with objects
-
-### moving between boards
-show how ops use #boards, and #board command to move the player between boards
-show how setting board @stats link boards together
-show how an object can move a player to a different #board
-
-### adding sound
-explaining #play
-a case for #bgplay
-
-### sharing what you have made
-explain how to use #share 
-
-### recap
-recap with further reading categories listed. 
