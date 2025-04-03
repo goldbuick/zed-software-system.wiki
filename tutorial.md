@@ -63,13 +63,13 @@ for a very in depth reference for zzt-oop look here https://museumofzzt.com/arti
 ### learning zss syntax
 zss is based off of zzt-oop and extends the language with some quality of life improvements.
 
-#### stat
-#### text
-#### movement
-#### command
-#### label
-#### comment
-#### hyperlink
+#### `@  stat`
+#### `"  text`
+#### `/? movement`
+#### `#  command`
+#### `:  label`
+#### `'  comment`
+#### `!  hyperlink`
 
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages.
