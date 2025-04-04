@@ -115,12 +115,20 @@ this marks the line as an entry point for your code. when a given board element 
 
 #### `'  comment`
 ```
-'comments are inactive labels
+'this is the spooky part
+```
+comments are inactive labels 
+```
+'<name>
 ```
 
 #### `!  hyperlink`
 ```
-!<target>; label text
+!openthedoor;open the front gate
+```
+this creates a link that will send the given message
+```
+!<target>;<label text>
 ```
 
 ### updating the boardview
