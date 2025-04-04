@@ -62,9 +62,21 @@ for a very in depth reference for zzt-oop look here https://apocalyptech.com/gam
 
 ### learning zss syntax
 zss is based off of zzt-oop and extends the language with some quality of life improvements.
+the first character of each statement determines how the rest of the line is treated. 
 
 #### `@  stat`
+```
+@<name>
+@<stat> [value]
+```
+
 #### `"  text`
+```
+Any line that does not start with `@/?#'!` is considered text
+" Starting a line with a quote will give you control over leading spaces
+" @@@ and make it easier to use special characters
+```
+
 #### `/? movement`
 #### `#  command`
 #### `:  label`
