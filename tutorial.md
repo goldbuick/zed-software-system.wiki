@@ -78,6 +78,14 @@ Any line that does not start with `@/?#'!` is considered text
 ```
 
 #### `/? movement`
+```
+' ? try to move given direction
+?east
+' / try to move given direction, will keep trying until movement succeeds
+' this will move north 2 times, and west 2 times
+/n/n/w/w
+```
+
 #### `#  command`
 #### `:  label`
 #### `'  comment`
