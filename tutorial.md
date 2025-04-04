@@ -66,8 +66,8 @@ the first character of each statement determines how the rest of the line is tre
 
 #### `@  stat`
 ```
-@<name>
-@<stat> [value]
+@notepad
+@event audio
 ```
 
 #### `"  text`
@@ -87,9 +87,28 @@ Any line that does not start with `@/?#'!` is considered text
 ```
 
 #### `#  command`
+```
+#cycle 1
+```
+this updates the object board element to update every frame.
+```
+#<command> [<word> <word> <word>]
+```
+
 #### `:  label`
+```
+:baffle
+```
+
 #### `'  comment`
+```
+'comments are inactive labels
+```
+
 #### `!  hyperlink`
+```
+!<target>; label text
+```
 
 ### updating the boardview
 in order to have a player moving around on the board we need at least two codepages.
