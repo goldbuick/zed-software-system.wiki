@@ -69,6 +69,11 @@ the first character of each statement determines how the rest of the line is tre
 @notepad
 @event audio
 ```
+the first `@` is used to set the type & name of the codepage.
+```
+@<name>
+@<type> <name>
+```
 
 #### `"  text`
 ```
@@ -85,6 +90,10 @@ Any line that does not start with `@/?#'!` is considered text
 ' this will move north 2 times, and west 2 times
 /n/n/w/w
 ```
+directional words
+```
+?<dir>
+```
 
 #### `#  command`
 ```
@@ -98,6 +107,10 @@ this updates the object board element to update every frame.
 #### `:  label`
 ```
 :baffle
+```
+this marks the line as an entry point for your code. when a given board element gets a baffle message, code will pick up at the label.
+```
+:<name>
 ```
 
 #### `'  comment`
