@@ -53,14 +53,14 @@ we handle interactions between the game engine, and board elements through sendi
 #### player
 player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
 
-### using the terminal
+## using the terminal
 todo: talk about how to open / close the terminal. what it means to run a cli `#command`.
 
-### what is zss ?
+## what is zss ?
 zss is zed.cafe's scripting language and it is based off of zzt-oop.
 for a very in depth reference for zzt-oop look here https://apocalyptech.com/games/zzt/manual/langref.html
 
-### learning zss syntax
+## learning zss syntax
 zss is based off of zzt-oop and extends the language with some quality of life improvements.
 the first character of each statement determines how the rest of the line is treated. 
 
@@ -131,7 +131,7 @@ this creates a link that will send the given message
 !<target>;<label text>
 ```
 
-### updating the boardview
+## updating the boardview
 in order to have a player moving around on the board we need at least two codepages.
 
 <img width="1312" alt="image" src="https://github.com/user-attachments/assets/f3dbdf4d-6d35-447b-87e3-33b16eb04125" />
@@ -182,7 +182,7 @@ you should now be able to use the arrow keys to move around and your player shou
 
 https://bytes.zed.cafe/PrAQt4i8 
 
-### adding a floor to the void
+## adding a floor to the void
 ```
 @terrain floor
 @iswalkable
@@ -190,10 +190,10 @@ https://bytes.zed.cafe/PrAQt4i8
 @color 6
 ```
 
-### sharing your work
+## sharing your work
 ```
 #share
 ```
 
-### extra credit
+## extra credit
 links to other tutorials
