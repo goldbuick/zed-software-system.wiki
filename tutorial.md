@@ -54,7 +54,9 @@ we handle interactions between the game engine, and board elements through sendi
 player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
 
 ## using the terminal
-todo: talk about how to open / close the terminal. what it means to run a cli `#command`.
+#### what is the terminal
+#### opening / closing the terminal
+#### running `#comands`
 
 ## what is zss ?
 zss is zed.cafe's scripting language and it is based off of zzt-oop.
