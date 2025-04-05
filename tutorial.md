@@ -198,6 +198,13 @@ update the terrain codepage with the following stats.
 * `@char 176` this sets the char for the terrain to 176
 * `@color 6` this sets the color of the terrain to brown
 
+next open the terminal and run 
+```
+#change empty floor
+``` 
+<img width="1582" alt="image" src="https://github.com/user-attachments/assets/bd1dfe2b-b25c-4878-bce3-e7f9ffbe14e0" />
+
+
 ## sharing your work
 ```
 #share
