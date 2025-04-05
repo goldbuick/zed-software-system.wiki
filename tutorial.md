@@ -1,7 +1,7 @@
 # description
 this is a starter tutorial on how to get a player moving around on the screen!
 
-tl;dr link to a finished example https://bytes.zed.cafe/PrAQt4i8. 
+tl;dr link to a finished example https://bytes.zed.cafe/YtDd95m9. 
 this is for you to use as a working reference while you follow the tutorial.
 by the end of the tutorial you should end up with a book like the finished example 👍🏻 
 
@@ -183,12 +183,20 @@ you should now be able to use the arrow keys to move around and your player shou
 https://bytes.zed.cafe/PrAQt4i8 
 
 ## adding a floor to the void
+open the terminal and add a terrain floor codepage.
+```
+@terrain floor
+```
+update the terrain codepage with the following stats.
 ```
 @terrain floor
 @iswalkable
 @char 176
 @color 6
 ```
+* `@iswalkable` this sets the collision as WALK for the terrain
+* `@char 176` this sets the char for the terrain to 176
+* `@color 6` this sets the color of the terrain to brown
 
 ## sharing your work
 ```
