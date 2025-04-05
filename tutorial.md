@@ -204,6 +204,7 @@ next open the terminal and run
 ``` 
 <img width="1582" alt="image" src="https://github.com/user-attachments/assets/bd1dfe2b-b25c-4878-bce3-e7f9ffbe14e0" />
 
+after running the `#change` command you should now see brown floor on the boardview
 
 ## sharing your work
 ```
