@@ -34,9 +34,9 @@ https://en.wikipedia.org/wiki/ZZT
 * `player` player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
 
 ## using the terminal
-#### what is the terminal
-#### opening / closing the terminal
-#### running `#comands`
+* what is the terminal
+* opening / closing the terminal
+* running `#comands`
 
 ## what is zss ?
 zss is zed.cafe's scripting language and it is based off of zzt-oop.
