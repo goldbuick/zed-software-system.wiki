@@ -13,9 +13,8 @@ one of zed.cafe's shortcut keys is ctrl+s. you can save from anywhere and it wil
 
 <img width="649" alt="image" src="https://github.com/user-attachments/assets/f920926b-932f-44f9-be99-7ac5c28c3cfb" />
 
-you should see a message like wrote X number of chars + an abbreviation of the data saved to the url. 
-
-the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
+* you should see a message like wrote X number of chars + an abbreviation of the data saved to the url. 
+* the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI...` 
 
 ## terminology 
 we have a handful of topics on zed.cafe that we use to describe how things are setup and work.
