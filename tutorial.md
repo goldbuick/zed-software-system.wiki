@@ -20,38 +20,19 @@ the url should now look more like => `https://zed.cafe/#UEsDBAoAAAAIAAAgIgHcACzI
 ## terminology 
 we have a handful of topics on zed.cafe that we use to describe how things are setup and work.
 
-#### codepage
-a codepage is one of the basic building blocks of zed.cafe. it is a simple container of code + game data.
+* `codepage` a codepage is one of the basic building blocks of zed.cafe. it is a simple container of code + game data.
 what kind of game data is based on what the codepage describes.
-
-#### book
-a book is a collection of codepages, a human readable id, and persistent flags.
+* `book` a book is a collection of codepages, a human readable id, and persistent flags.
 it holds both the code for and the state of the currently running software. 
-
-#### zzt
-ZZT is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeney.
+* `zzt` zzt is a 1991 action adventure puzzle video game and game creation system made by Tim Sweeney.
 https://en.wikipedia.org/wiki/ZZT
-
-#### zss
-zss is zed.cafe's scripting language and is based on zzt-oop.
-
-#### stat
-stats are game element attributes. things like what color? what char? we have a standard set of built-in stats, but also support adding custom ones as well.
-
-#### flag
-flags are values held by players. things like health, ammo, etc..
-
-#### words
-we use words to describe values in zss, things like colors, directions, numbers and text.
-
-#### commands
-commands are used to make changes to the currently running software. things like changing board elements, sending a message, updating stats or flags.
-
-#### message
-we handle interactions between the game engine, and board elements through sending messages. when one board element bumps into another, we send a message as a response.
-
-#### player
-player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
+* `zss` zss is zed.cafe's scripting language and is based on zzt-oop.
+* `stat` stats are game element attributes. things like what color? what char? we have a standard set of built-in stats, but also support adding custom ones as well.
+* `flag` flags are values held by players. things like health, ammo, etc..
+* `words` we use words to describe values in zss, things like colors, directions, numbers and text.
+* `commands` commands are used to make changes to the currently running software. things like changing board elements, sending a message, updating stats or flags.
+* `message` we handle interactions between the game engine, and board elements through sending messages. when one board element bumps into another, we send a message as a response.
+* `player` player board elements are how users pilot their way through the game. a player also carries with it a collection of flags like health, ammo, gems.
 
 ## using the terminal
 #### what is the terminal
