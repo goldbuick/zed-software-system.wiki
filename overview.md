@@ -2,7 +2,7 @@
 
 when you first visit https://zed.cafe it should default to a blue open terminal. 
 
-<img src="https://github.com/goldbuick/zed-software-system/blob/main/rez/empty-terminal.png"  width="600">
+![image](https://github.com/user-attachments/assets/ea55de72-10cb-4ca5-80ef-dcd82e9a8467)
 
 the terminal is one of the ways you interact with games and software on zed.cafe.
 * press esc to close the terminal
