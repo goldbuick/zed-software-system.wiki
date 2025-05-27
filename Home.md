@@ -7,6 +7,8 @@
 * or learn how to [share](share) something you have made in zed.cafe
 
 ## example request queue
+* disable crt fx -
+* chip's challenge like -  
 * burger joint - a really simple shop example or something; like a burger joint type restaurant you can walk around, talk to people, buy things, visit the back room, maybe figure out a simple puzzle. 
 * your ask here
 
