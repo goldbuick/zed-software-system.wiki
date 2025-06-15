@@ -9,4 +9,7 @@
 ## feature
 ## loaders
 
+```mermaid
+  info
+```
 
