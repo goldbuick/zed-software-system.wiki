@@ -5,7 +5,7 @@
 * or read a [tutorial](tutorial) 
 * or check out the [faq pages](faqpages) for answers to frequently asked questions!
 * or learn how to [share](share) something you have made in zed.cafe
-* play the current build of [Tom's notebook](https://bytes.zed.cafe/aWzl2tzt) a manual for zed cafe (WIP)
+* play the current build of [Tom's notebook](https://bytes.zed.cafe/VeOO2uoa) a manual for zed cafe (WIP)
 
 ## example request links
 * absolute barebones to show a board - https://bytes.zed.cafe/mqUmy0qs
