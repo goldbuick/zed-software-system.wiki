@@ -7,8 +7,9 @@
 * or learn how to [share](share) something you have made in zed.cafe
 * play the current build of [Tom's notebook](https://bytes.zed.cafe/xjcZ544r) a manual for zed cafe (WIP)
 
-## example request links
+## example software links
 * absolute barebones to show a board - https://bytes.zed.cafe/mqUmy0qs
+* mini-kit v1 - https://bytes.zed.cafe/yiHedcyt
 * disable crt fx - https://bytes.zed.cafe/fwqEy0vw refresh the page after updating config
 * chip's challenge like -  
 * burger joint - https://bytes.zed.cafe/Tizby5uw a really simple shop example or something; like a burger joint type restaurant you can walk around, talk to people, buy things, visit the back room, maybe figure out a simple puzzle. 
