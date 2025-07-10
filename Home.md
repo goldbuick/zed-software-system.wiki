@@ -8,7 +8,7 @@
 * play the current build of [Tom's notebook](https://bytes.zed.cafe/xjcZ544r) a manual for zed cafe (WIP)
 
 ## example software links
-* ZTK - ZZT Tool Kit - https://bytes.zed.cafe/NNdesmfw
+* ZTK - ZZT Tool Kit - https://bytes.zed.cafe/JaIN5t69
 * absolute barebones to show a board - https://bytes.zed.cafe/mqUmy0qs
 * disable crt fx - https://bytes.zed.cafe/fwqEy0vw refresh the page after updating config
 * chip's challenge like -  
