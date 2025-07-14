@@ -6,6 +6,7 @@
 * or check out the [faq pages](faqpages) for answers to frequently asked questions!
 * or learn how to [share](share) something you have made in zed.cafe
 * play the current build of [Tom's notebook](https://bytes.zed.cafe/xjcZ544r) a manual for zed cafe (WIP)
+* look through the list of available [zed.cafe STKs](stklist)
 
 ## example software links
 * ZTK - ZZT Tool Kit - https://bytes.zed.cafe/zTWdd2gd
