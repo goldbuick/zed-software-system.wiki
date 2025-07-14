@@ -9,7 +9,6 @@
 * look through the list of available [zed.cafe STKs](stklist)
 
 ## example software links
-* ZTK - ZZT Tool Kit - https://bytes.zed.cafe/zTWdd2gd
 * absolute barebones to show a board - https://bytes.zed.cafe/mqUmy0qs
 * disable crt fx - https://bytes.zed.cafe/fwqEy0vw refresh the page after updating config
 * chip's challenge like -  
