@@ -2,3 +2,5 @@
 ZTK - ZZT Tool Kit, https://bytes.zed.cafe/RaZL5f1q
 
 Simple Chat, https://bytes.zed.cafe/TzYybda8
+
+TTS Nicely Queue'd, https://bytes.zed.cafe/oKeWbohs
