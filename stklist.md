@@ -12,4 +12,4 @@
 
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
 
-[read about boards](board)
+[read about boards | openit read](board)
