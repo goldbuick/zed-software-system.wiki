@@ -12,5 +12,3 @@ Welcome to zed cafe!
 ***
 
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
-
-![cp437 charset](https://github.com/user-attachments/assets/08d22b65-2114-41b5-b954-cd57e5b9f940)
