@@ -12,3 +12,5 @@ Welcome to zed cafe!
 ***
 
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
+
+![badfrog](https://github.com/user-attachments/assets/dd87c58f-070b-42df-8b3f-9c499ad043de)
