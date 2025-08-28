@@ -8,3 +8,18 @@ TTS Nicely Queue'd, https://bytes.zed.cafe/AcPxd0nf
 TTS All at Once, https://bytes.zed.cafe/hJtud0ql
 
 [self link](stklist)
+
+* a
+* b
+* c
+
+***
+
+1. a
+1. b
+1. c
+
+> what does this look like??
+
+
+ 
