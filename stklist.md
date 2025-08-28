@@ -8,5 +8,6 @@
 
 [TTS All at Once | openit inline](https://bytes.zed.cafe/hJtud0ql)
 
+***
 
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
