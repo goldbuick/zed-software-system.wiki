@@ -1,4 +1,4 @@
-$purple welcome to zed dot cafe!
+$purple$3$3$3 welcome to zed dot cafe! $3$3$3
 
 # stk list
 
