@@ -1,4 +1,3 @@
-# WIP dictionary of commands
 
 just testing ...
 
