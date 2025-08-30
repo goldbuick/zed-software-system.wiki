@@ -13,3 +13,11 @@ $purple$3$3$3 welcome to zed dot cafe! $3$3$3
 ***
 
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
+
+![image test | viewit](https://placecats.com/neo/300/200)
+
+> just testing
+> this to see how it looks?
+
+
+
