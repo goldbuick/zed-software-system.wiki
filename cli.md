@@ -4,7 +4,7 @@ $purple$3$3$3 welcome to zed dot cafe! $3$3$3
 
 [ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/RaZL5f1q)
 
-[Simple Chat | openit inline](https://bytes.zed.cafe/TzYybda8)
+[Simple Chat | openit inline](https://bytes.zed.cafe/niRKu3bv)
 
 [TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/AcPxd0nf)
 
