@@ -1,4 +1,8 @@
-$purple$3$3$3 welcome to zed dot cafe! $3$3$3
+$220$220$220$220 $220$220$220$220 $220$220$220
+$0$0$220$223
+$220$223$0$0
+$223$223$223$223
+
 # stk list
 [ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/bDSQu3vc)
 
