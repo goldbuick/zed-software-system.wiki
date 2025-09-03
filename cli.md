@@ -13,7 +13,7 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 ```
 
 # stk list
-[ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/bDSQu3vc)
+[ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/bzrrzs2z)
 
 [Simple Chat | openit inline](https://bytes.zed.cafe/niRKu3bv)
 
