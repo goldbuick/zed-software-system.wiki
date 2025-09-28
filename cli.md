@@ -11,7 +11,6 @@ $dkblue$onblack$219$219$219$ltgray$ondkblue$223$white$onblack$219$219$219$219$21
 $ltgray$ondkblue$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$white$223$223$ltgray$205$205$205$205$205$205$205$205$205$205
 $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$white$108$111$103$111$32$98$121$32$68$97$118$101$50
 ```
-
 # stk list
 [ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/rsrF7e5c)
 
@@ -20,6 +19,8 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 [TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/AcPxd0nf)
 
 [TTS All at Once | openit inline](https://bytes.zed.cafe/hJtud0ql)
+
+[FUN facts | openit inline](https://bytes.zed.cafe/oLmzadov)
 ***
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
 
