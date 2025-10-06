@@ -18,7 +18,7 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 
 [TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/zakcq5ym)
 
-[TTS All at Once | openit inline](https://bytes.zed.cafe/hJtud0ql)
+[TTS All at Once | openit inline](https://bytes.zed.cafe/ejKfq644)
 
 [FUN facts | openit inline](https://bytes.zed.cafe/oLmzadov)
 ***
