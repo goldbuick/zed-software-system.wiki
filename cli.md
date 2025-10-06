@@ -20,7 +20,7 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 
 [TTS All at Once | openit inline](https://bytes.zed.cafe/ejKfq644)
 
-[FUN facts | openit inline](https://bytes.zed.cafe/oLmzadov)
+[FUN facts | openit inline](https://bytes.zed.cafe/CPvUq6xq)
 ***
 [open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
 
