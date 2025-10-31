@@ -14,7 +14,7 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 # stk list
 [ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/Plcvri4f)
 
-[Simple Chat | openit inline](https://bytes.zed.cafe/syIzri9l)
+[Simple Chat | openit inline](https://bytes.zed.cafe/qGkx05ct)
 
 [TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/jwueq79k)
 
