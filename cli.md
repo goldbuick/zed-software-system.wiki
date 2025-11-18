@@ -12,7 +12,7 @@ $ltgray$ondkblue$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205
 $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$white$108$111$103$111$32$98$121$32$68$97$118$101$50
 ```
 # stk list
-[ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/Plcvri4f)
+[ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/wEGywmai)
 
 [Simple Chat | openit inline](https://bytes.zed.cafe/qGkx05ct)
 
