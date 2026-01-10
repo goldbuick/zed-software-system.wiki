@@ -16,7 +16,7 @@ $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219
 
 [Simple Chat | openit inline](https://bytes.zed.cafe/qGkx05ct)
 
-[TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/jwueq79k)
+[TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/FaUkmz2p)
 
 [TTS All at Once | openit inline](https://bytes.zed.cafe/VnFyq7b3)
 
