@@ -1,4 +1,3 @@
-```
 $dkblue$onblack$219$219$219$219$219$219$ondkblue$219$blwhite$220$dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219
 $dkblue$onblack$219$219$219$219$219$219$blwhite$ondkblue$220$dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219
 $dkblue$onblack$219$219$219$219$219$219$219$blwhite$ondkblue$220$dkblue$onblack$219$219$219$ondkblue$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$onblack$219
@@ -10,17 +9,15 @@ $dkblue$onblack$219$white$ondkblue$223$220$ltgray$onblack$219$white$219$onblue$2
 $dkblue$onblack$219$219$219$ltgray$ondkblue$223$white$onblack$219$219$219$219$219$219$ondkblue$223$dkblue$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$white$220$dkblue$219$219$white$219$dkblue$219$219$219$219$219$219$219$219$219
 $ltgray$ondkblue$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$205$white$223$223$ltgray$205$205$205$205$205$205$205$205$205$205
 $dkblue$onblack$219$219$219$219$219$219$219$219$219$219$219$ondkblue$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$219$white$108$111$103$111$32$98$121$32$68$97$118$101$50
-```
+
 # stk list
-[ZTK - ZZT Tool Kit | openit inline](https://bytes.zed.cafe/IpWRvfwy)
+[ZTK - ZZT Tool Kit](https://bytes.zed.cafe/IpWRvfwy)
 
-[Simple Chat | openit inline](https://bytes.zed.cafe/qGkx05ct)
+[Simple Chat](https://bytes.zed.cafe/qGkx05ct)
 
-[TTS Nicely Queue'd | openit inline](https://bytes.zed.cafe/FaUkmz2p)
+[TTS Nicely Queue'd](https://bytes.zed.cafe/FaUkmz2p)
 
-[TTS All at Once | openit inline](https://bytes.zed.cafe/gPyVmz5u)
+[TTS All at Once](https://bytes.zed.cafe/gPyVmz5u)
 
-[FUN facts | openit inline](https://bytes.zed.cafe/CPvUq6xq)
-***
-[open help wiki | openit](https://github.com/goldbuick/zed-software-system/wiki)
+[FUN facts](https://bytes.zed.cafe/CPvUq6xq)
 
